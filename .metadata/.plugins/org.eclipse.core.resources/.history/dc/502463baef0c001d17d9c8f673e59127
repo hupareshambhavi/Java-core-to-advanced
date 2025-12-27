@@ -1,0 +1,12 @@
+package com.example;
+
+public class ReverseString {
+	String a="Apple";
+	
+	for(i=a.length;i<=0;i--) {
+		
+	}
+			
+			
+}
+}

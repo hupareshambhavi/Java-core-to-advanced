@@ -1,0 +1,15 @@
+package com.example;
+
+public class ReverseString {
+	public static void main(String[] args) {
+		String a="Apple";
+		for(int i=a.length();i<=0;i--) {
+			System.out.println("Reverse is:"+a.charAt(i));
+			
+		}
+	}
+	
+			
+			
+
+}

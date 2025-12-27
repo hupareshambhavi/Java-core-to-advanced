@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;Array1&apos; to &apos;Array1Genericclass&apos;" description="Rename resource &apos;Array1&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/Array1" name="Array1Genericclass" stamp="1651587978236" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;LinkeddEMO&apos; to &apos;LinkedDemo&apos;" description="Rename resource &apos;LinkeddEMO&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/LinkeddEMO" name="LinkedDemo" stamp="1651756037261" updateReferences="true"/>
+</session>
